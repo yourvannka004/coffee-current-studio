@@ -1,0 +1,29 @@
+:root{--bg:#f6efe6;--ink:#2b1a12;--brown:#6b3e26;--cream:#fffaf3;--accent:#d9822b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Kantumruy Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.logo{font-family:"Fraunces",serif}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 6vw;background:var(--ink);color:var(--cream)}
+.logo{font-size:1.3rem}.nav a{color:var(--cream);text-decoration:none;margin-left:18px;opacity:.85}.nav a:hover{opacity:1;color:var(--accent)}
+.hero{padding:90px 6vw;background:linear-gradient(120deg,#2b1a12,#6b3e26);color:var(--cream)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.5rem);margin:.2em 0;line-height:1.05}.eyebrow{color:var(--accent);letter-spacing:.15em;text-transform:uppercase}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;padding:12px 26px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}.btn.ghost{background:transparent;color:var(--brown);border:2px solid var(--brown);margin-top:12px}
+.section{padding:60px 6vw}.section.alt{background:var(--cream)}
+h2{font-size:2rem;margin-top:0}h2 span{display:block;font-family:"Kantumruy Pro";font-size:1rem;color:var(--brown);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.item{background:var(--cream);border-radius:16px;padding:20px;box-shadow:0 4px 14px #0001}
+.item .emoji{font-size:2.4rem}.item .price{color:var(--brown);font-weight:600}.item button{margin-top:10px;padding:8px 16px}
+form{max-width:720px;display:grid;gap:14px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:flex;flex-direction:column;font-size:.9rem;gap:4px;font-weight:600}
+input,select,textarea{font:inherit;padding:10px;border:1px solid #cbb8a5;border-radius:10px;background:#fff}
+.total{font-size:1.2rem}.error{color:#b42318;margin:0;min-height:1em}
+.confirm{margin-top:20px;max-width:720px;background:#e7f6ea;border:1px solid #6bbf7a;padding:18px;border-radius:12px}.hidden{display:none}
+.order{display:flex;justify-content:space-between;gap:12px;background:var(--cream);padding:14px 18px;border-radius:12px;margin-bottom:10px;border-left:6px solid var(--accent)}
+.order .time{font-family:"Fraunces";font-size:1.4rem;color:var(--brown)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#fff;padding:20px;border-radius:16px}.status{font-weight:600}
+.map{width:100%;height:300px;border:0;border-radius:16px;margin-top:20px}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.member{background:#5cd6c9;padding:16px;border-radius:14px;display:flex;flex-direction:column}.member.owner{background:#ffe08a}
+footer{text-align:center;padding:24px;background:var(--ink);color:var(--cream)}
+@media(max-width:600px){.row{grid-template-columns:1fr}.nav a{margin:0 8px}}
